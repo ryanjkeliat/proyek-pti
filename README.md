@@ -5,10 +5,10 @@ Proyek praktikum **Program Studi D-3 Teknik Informatika, Fakultas Vokasi, Univer
 ---
 
 ## Identitas Pembuat
-* **Nama Mahasiswa 1:** [Isi Nama Lengkap] (`[Isi NIM]`)
-* **Nama Mahasiswa 2:** [Isi Nama Lengkap] (`[Isi NIM]`)
-* **Nama Mahasiswa 3:** [Isi Nama Lengkap] (`[Isi NIM]`)
-* **Kelas / KOM:** KOM A2'26
+* **Nama Mahasiswa 1:** Heryan Jentri Keliat (`261712044`)
+* **Nama Mahasiswa 2:** Dennis Alex Candra Napitupulu (`261712042`)
+* **Nama Mahasiswa 3:** Nur Hafshah (`261712025`)
+* ** KOM:** KOM A2'26
 * **Tahun:** 2026
 
 ---
